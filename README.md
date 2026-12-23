@@ -1,16 +1,16 @@
 # BIMdev
 
-Bienvenue sur l'espace GitHub de [BIMdev](https://github.com/BIMdevB2), une organisation qui réunit des projets de développement.
+Welcome to the GitHub space of [BIMdev](https://github.com/BIMdevB2), an organization bringing together development projects.
 
-## Nos projets
+## Our projects
 
-- [BIM-Stream](https://github.com/BIMdevB2/BIM-Stream) : une plateforme pour regarder des vidéos et rejoindre des diffusions en direct.
-- [KitchenScript](https://github.com/BIMdevB2/KitchenScript) : un livre de recettes interactif pensé pour les développeurs.
+- [BIM-Stream](https://github.com/BIMdevB2/BIM-Stream): a platform for watching videos and joining live streams.
+- [KitchenScript](https://github.com/BIMdevB2/KitchenScript): an interactive recipe book designed for developers.
 
-Découvrez aussi [tous les dépôts de l'organisation](https://github.com/orgs/BIMdevB2/repositories).
+Explore [all repositories in the organization](https://github.com/orgs/BIMdevB2/repositories).
 
-## Membres
+## Members
 
 - [ibozag (@ibozag03-glitch)](https://github.com/ibozag03-glitch)
 
-Cette liste présente les membres publics. Retrouvez la liste à jour sur la [page des membres](https://github.com/orgs/BIMdevB2/people).
+This list shows publicly visible members. See the [members page](https://github.com/orgs/BIMdevB2/people) for the latest list.
