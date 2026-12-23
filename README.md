@@ -11,6 +11,8 @@ Explore [all repositories in the organization](https://github.com/orgs/BIMdevB2/
 
 ## Members
 
+- [hrakotoarivelo75-sys (@hrakotoarivelo75-sys)](https://github.com/hrakotoarivelo75-sys)
 - [ibozag (@ibozag03-glitch)](https://github.com/ibozag03-glitch)
+- [Massyl (@Massyl-SAIB)](https://github.com/Massyl-SAIB)
 
 This list shows publicly visible members. See the [members page](https://github.com/orgs/BIMdevB2/people) for the latest list.
